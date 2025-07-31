@@ -46,6 +46,11 @@ function replacePlaceholders(html, mockData) {
     return html.replace(/{{([^}]+)}}/g, (match, key) => mockData[key.trim()] || match);
 }
 
+// 删除script脚本
+function removeScriptTags(html) {
+    return html.replace(/<script[^>]*?>[\s\S]*?<\/script>/gi, '');
+}
+
 // 主函数
 async function main() {
     try {
@@ -62,8 +67,7 @@ async function main() {
         processedHtml = replacePlaceholders(processedHtml, mockData);
 
         // 3. 删除script脚本
-        const inlineScriptRegex = /<script[^>]*?>[\s\S]*?<\/script>/gi;
-        processedHtml = processedHtml.replace(inlineScriptRegex, '');
+        processedHtml = removeScriptTags(processedHtml);
 
         // 4. 使用Handlebars处理剩余的表达式（如果有）
         const template = Handlebars.compile(processedHtml);

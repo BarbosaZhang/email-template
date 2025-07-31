@@ -25,7 +25,6 @@
             .main {
                 max-width: 740px;
                 margin: 0 auto;
-                padding: 0 16px;
             }
             .banner {
                 width: 100%;
@@ -50,11 +49,10 @@
                 font-weight: 400;
                 font-size: 16px;
                 line-height: 28px;
-                padding-bottom: 12px;
             }
             .img {
                 width: 100%;
-                margin-top: 36px;
+                margin-top: 24px;
             }
             .btn {
                 display: block;
@@ -110,7 +108,6 @@
                     class="banner"
                     src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/ee351353-2cdd-41cd-82a7-587cbb0c0498/1480x320.png"
                     alt="bossjob"
-                    height="160"
                 />
                 <div class="cards">
                     <div class="title">{{hello}}</div>
@@ -119,10 +116,9 @@
                         class="img"
                         src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/d48f6365-dde7-4c54-a73e-1111bed17931/1216x640.png"
                         alt="bossjob"
-                        height="322"
                     />
                 </div>
-                <a class="btn" target="_blank" href="{{origin}}?from=email">{{btn}}</a>
+                <a class="btn" target="_blank" href="{{origin}}?from=email&type=vip&vipEndTime={{vipEndTime}}">{{btn}}</a>
             </div>
             <div class="footer">
                 <div class="footer-title">{{followUs}}</div>

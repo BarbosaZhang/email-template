@@ -1,10 +1,11 @@
 export default () => {
     const config = {
+        vipEndTime: 1753948398458, // vip结束时间
         origin: 'https://aicv.bossjob.com/en-us', // url包含地区与语言
         // 文案
         hello: 'Hi Jordan Smith,',
         content:
-            '🎉Great news!  Yu Hien, a Human Resource Manager at Bossjob, has requested your resume for the role of Product Manager.This could be the start of something big — let them know you`re ready!', // 正文
+            '🎉Great news!  Yu Hien, a Human Resource Manager at Bossjob, has requested your resume for the role of Product Manager.This could be the start of something big — let them know you`re ready!',
         btn: 'Access Templates Now',
         followUs: 'Follow us on',
         sentBy: 'Sent by Bossjob',
