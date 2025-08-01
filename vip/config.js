@@ -1,6 +1,7 @@
 export default () => {
     const config = {
-        vipEndTime: 1753948398458, // vip结束时间
+        userId: 2862695, // 用于识别用户
+        vipEndTime: 1854021131863, // vip结束时间 1754021131863
         origin: 'https://aicv.bossjob.com/en-us', // url包含地区与语言
         // 文案
         hello: 'Hi Jordan Smith,',
