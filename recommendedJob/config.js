@@ -1,6 +1,7 @@
 export default () => {
     const config = {
-        url: 'https://bossjob.com/en-us/chat/8170473', // 跳转地址
+        chatId: '8170473',
+        origin: 'https://bossjob.com/en-us', // url包含地区与语言
         // 文案
         hello: 'Hi Jordan Smith,',
         content:
