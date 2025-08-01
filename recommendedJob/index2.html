@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" style="padding: 0; margin: 0">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Recommended Job - Experimental Group</title>
+        <script type="module">
+            import f from './config.js';
+            f();
+        </script>
+    </head>
+    <body style="background-color: #f5f5f5; font-family: Arial, sans-serif; padding: 0; margin: 0">
+        <div class="main" style="max-width: 740px; margin: 0 auto">
+            <div class="bg" style="background: #92add6 linear-gradient(0deg, #eff4fb 0%, #0066ff 100%); padding-bottom: 5%">
+                <img
+                    class="banner"
+                    src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/ee351353-2cdd-41cd-82a7-587cbb0c0498/1480x320.png"
+                    alt="bossjob"
+                    style="width: 100%; display: block"
+                />
+                <div class="cards" style="margin: 0 5% 3%; padding: 3.6%; background: #fff; border-radius: 20px">
+                    <div class="title" style="font-weight: 600; font-size: 18px; line-height: 28px; padding-bottom: 12px">{{hello}}</div>
+                    <div class="content" style="font-weight: 400; font-size: 16px; line-height: 28px">{{content}}</div>
+                    <div class="card" style="background-color: #f4f5f6; border-radius: 12px; padding: 16px; margin-top: 24px">
+                        <a
+                            class="card-header"
+                            target="_blank"
+                            href="{{origin}}/chat/{{chatId}}?from=email&type=recommendedJob"
+                            style="
+                                display: block;
+                                background-color: #ffffff;
+                                border-radius: 10px;
+                                padding: 16px;
+                                color: #646566;
+                                text-decoration: none;
+                                cursor: pointer;
+                            "
+                        >
+                            <div class="job-title" style="font-weight: 700; font-size: 20px; line-height: 28px; color: #000">
+                                {{jobTitle}}
+                                <div class="salary" style="float: right; color: #1c70ee; font-weight: 500; font-size: 14px">{{salary}}</div>
+                            </div>
+                            <div class="companyName" style="font-weight: 500; font-size: 14px; line-height: 22px; padding: 3px 0 12px">
+                                {{companyName}}
+                            </div>
+                            <div
+                                class="job-des"
+                                style="
+                                    font-weight: 500;
+                                    font-size: 14px;
+                                    line-height: 22px;
+                                    height: 66px;
+                                    overflow: hidden;
+                                    display: -webkit-box;
+                                    -webkit-line-clamp: 3;
+                                    -webkit-box-orient: vertical;
+                                "
+                            >
+                                {{jobDescription}}
+                            </div>
+                        </a>
+                        <div class="chat-box" style="margin-top: 16px; overflow: hidden">
+                            <img src="{{avatarURL}}" alt="robot" class="robot" style="width: 40px; float: left; display: block" />
+                            <div
+                                class="chat-card"
+                                style="
+                                    background-color: #ffffff;
+                                    border-radius: 10px;
+                                    padding: 16px 12px;
+                                    max-width: 305px;
+                                    margin-left: 48px;
+                                "
+                            >
+                                <div class="chat-header" style="font-weight: 500; font-size: 16px; line-height: 24px; padding-bottom: 12px">
+                                    <img
+                                        src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/d4711b4a-9268-4e46-82bc-8d2657e29374/72x72.png"
+                                        alt="robot"
+                                        class="IM"
+                                        style="width: 36px; float: left; margin-right: 8px; display: block"
+                                    />
+                                    {{sendResume}}
+                                </div>
+                                <a
+                                    class="chat-btn"
+                                    target="_blank"
+                                    href="{{origin}}/chat/{{chatId}}?from=email&type=recommendedJob"
+                                    style="
+                                        display: block;
+                                        border-radius: 10px;
+                                        font-weight: 600;
+                                        font-size: 16px;
+                                        line-height: 40px;
+                                        border: 1px solid #1c70ee;
+                                        color: #1c70ee;
+                                        margin-top: 8px;
+                                        text-align: center;
+                                        text-decoration: none;
+                                        cursor: pointer;
+                                    "
+                                >
+                                    {{agree}}
+                                </a>
+                                <a
+                                    class="chat-btn"
+                                    target="_blank"
+                                    href="{{origin}}/chat/{{chatId}}?from=email&type=recommendedJob"
+                                    style="
+                                        display: block;
+                                        border-radius: 10px;
+                                        font-weight: 600;
+                                        font-size: 16px;
+                                        line-height: 40px;
+                                        border: 1px solid #1c70ee;
+                                        color: #1c70ee;
+                                        margin-top: 8px;
+                                        text-align: center;
+                                        text-decoration: none;
+                                        cursor: pointer;
+                                    "
+                                >
+                                    {{decline}}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a
+                    class="btn"
+                    target="_blank"
+                    href="{{origin}}/chat/{{chatId}}?from=email&type=recommendedJob"
+                    style="
+                        display: block;
+                        margin: 24px 5% 0;
+                        height: 48px;
+                        line-height: 48px;
+                        text-align: center;
+                        font-weight: 700;
+                        font-size: 16px;
+                        color: #ffffff;
+                        background-color: #1c70ee;
+                        border-radius: 12px;
+                        text-decoration: none;
+                        cursor: pointer;
+                    "
+                    >{{btn}}</a
+                >
+            </div>
+            <div class="footer" style="padding: 24px 20px 30px; text-align: center; background-color: #ffffff">
+                <div class="footer-title" style="font-weight: 700; font-size: 16px; line-height: 24px">{{followUs}}</div>
+                <div class="footer-imgs" style="margin: 12px 0">
+                    <a
+                        target="_blank"
+                        href="{{FacebookUrl}}"
+                        style="display: inline-block; margin: 0 2px; text-decoration: none; cursor: pointer"
+                    >
+                        <img
+                            src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/1fa0f388-90f3-4791-bdbd-828daac6c00d/48x49.png"
+                            alt="Facebook"
+                            height="24"
+                            style="width: 24px; height: 24px; display: block"
+                        />
+                    </a>
+                    <a
+                        target="_blank"
+                        href="{{InstagramUrl}}"
+                        style="display: inline-block; margin: 0 2px; text-decoration: none; cursor: pointer"
+                    >
+                        <img
+                            src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/b8b272b8-b152-448d-83e6-a08aba07f853/48x49.png"
+                            alt="Instagram"
+                            height="24"
+                            style="width: 24px; height: 24px; display: block"
+                        />
+                    </a>
+                    <a
+                        target="_blank"
+                        href="{{LinkedinUrl}}"
+                        style="display: inline-block; margin: 0 2px; text-decoration: none; cursor: pointer"
+                    >
+                        <img
+                            src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/837c37ce-7377-4ac3-93d0-5cdbe2d9b25b/48x49.png"
+                            alt="Linkedin"
+                            height="24"
+                            style="width: 24px; height: 24px; display: block"
+                        />
+                    </a>
+                    <a
+                        target="_blank"
+                        href="{{YoutubeUrl}}"
+                        style="display: inline-block; margin: 0 2px; text-decoration: none; cursor: pointer"
+                    >
+                        <img
+                            src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/c7d150f9-af4c-46b5-8593-29a300058c7c/48x49.png"
+                            alt="Youtube"
+                            height="24"
+                            style="width: 24px; height: 24px; display: block"
+                        />
+                    </a>
+                    <a target="_blank" href="{{XUrl}}" style="display: inline-block; margin: 0 2px; text-decoration: none; cursor: pointer">
+                        <img
+                            src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/c5c6846f-a48e-42df-a099-69c674e0cf02/48x49.png"
+                            alt="X"
+                            height="24"
+                            style="width: 24px; height: 24px; display: block"
+                        />
+                    </a>
+                    <a
+                        target="_blank"
+                        href="{{TikTokUrl}}"
+                        style="display: inline-block; margin: 0 2px; text-decoration: none; cursor: pointer"
+                    >
+                        <img
+                            src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/de9c900b-ebb2-438f-aff1-0473c47e7aad/48x49.png"
+                            alt="TikTok"
+                            height="24"
+                            style="width: 24px; height: 24px; display: block"
+                        />
+                    </a>
+                    <a
+                        target="_blank"
+                        href="{{TelegramUrl}}"
+                        style="display: inline-block; margin: 0 2px; text-decoration: none; cursor: pointer"
+                    >
+                        <img
+                            src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/08d31d4d-f2e9-47d5-9336-2d5118cb2757/48x49.png"
+                            alt="Telegram"
+                            height="24"
+                            style="width: 24px; height: 24px; display: block"
+                        />
+                    </a>
+                </div>
+                <div class="footer-text" style="font-weight: 400; font-size: 16px; line-height: 28px; text-align: center; color: #646566">
+                    {{sentBy}}<br />
+                    {{contactForHelp}}
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

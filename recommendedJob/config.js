@@ -1,6 +1,6 @@
 export default () => {
     const config = {
-        avatarURL: 'http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/4737a751-8301-4592-ac2a-dbde1c25cd5d/80x80.png', // 头像
+        avatarURL: 'http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/4737a751-8301-4592-ac2a-dbde1c25cd5d/80x80.png', // 雇主头像，不要用机器人头像
         chatId: '8170473',
         origin: 'https://bossjob.com/en-us', // url包含地区与语言
         // 文案
