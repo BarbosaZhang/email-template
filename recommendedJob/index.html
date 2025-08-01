@@ -55,7 +55,7 @@
                 background-color: #f4f5f6;
                 border-radius: 12px;
                 padding: 16px;
-                margin-top: 36px;
+                margin-top: 24px;
             }
             .card-header {
                 display: block;
@@ -94,18 +94,18 @@
             }
             .chat-box {
                 margin-top: 16px;
+                overflow: hidden;
             }
             .robot {
                 width: 40px;
                 float: left;
-                margin-right: 8px;
             }
             .chat-card {
-                display: inline-block;
                 background-color: #ffffff;
                 border-radius: 10px;
                 padding: 16px 12px;
                 max-width: 305px;
+                margin-left: 48px;
             }
             .chat-header {
                 font-weight: 500;
@@ -196,11 +196,7 @@
                             <div class="job-des">{{jobDescription}}</div>
                         </a>
                         <div class="chat-box">
-                            <img
-                                src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/4737a751-8301-4592-ac2a-dbde1c25cd5d/80x80.png"
-                                alt="robot"
-                                class="robot"
-                            />
+                            <img src="{{avatarURL}}" alt="robot" class="robot" />
                             <div class="chat-card">
                                 <div class="chat-header">
                                     <img

@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const Handlebars = require('handlebars');
 
-const target = 'vip';
+const target = 'recommendedJob';
 // 配置选项
 const config = {
     inputFile: path.join(__dirname, `./${target}/index.html`), // 输入的Handlebars模板文件
