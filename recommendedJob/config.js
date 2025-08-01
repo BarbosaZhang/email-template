@@ -1,12 +1,10 @@
 export default () => {
     const config = {
-        chatId: '8170473',
-        origin: 'https://bossjob.com/en-us', // url包含地区与语言
+        url: 'https://bossjob.com/en-us/chat/8170473', // 跳转地址
         // 文案
         hello: 'Hi Jordan Smith,',
         content:
             '🎉Great news!  Yu Hien, a Human Resource Manager at Bossjob, has requested your resume for the role of Product Manager.This could be the start of something big — let them know you`re ready!',
-
         jobTitle: 'Java Developer',
         salary: '$30 - 50K [Daily]',
         companyName: 'Google Inc.',

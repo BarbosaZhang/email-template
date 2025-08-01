@@ -187,7 +187,7 @@
                     <div class="title">{{hello}}</div>
                     <div class="content">{{content}}</div>
                     <div class="card">
-                        <a class="card-header" target="_blank" href="{{origin}}/chat/{{chatId}}?from=email&type=recommendedJob">
+                        <a class="card-header" target="_blank" href="{{url}}">
                             <div class="job-title">
                                 {{jobTitle}}
                                 <div class="salary">{{salary}}</div>
@@ -210,17 +210,13 @@
                                     />
                                     {{sendResume}}
                                 </div>
-                                <a class="chat-btn" target="_blank" href="{{origin}}/chat/{{chatId}}?from=email&type=recommendedJob">
-                                    {{agree}}
-                                </a>
-                                <a class="chat-btn" target="_blank" href="{{origin}}/chat/{{chatId}}?from=email&type=recommendedJob">
-                                    {{decline}}
-                                </a>
+                                <a class="chat-btn" target="_blank" href="{{url}}"> {{agree}} </a>
+                                <a class="chat-btn" target="_blank" href="{{url}}"> {{decline}} </a>
                             </div>
                         </div>
                     </div>
                 </div>
-                <a class="btn" target="_blank" href="{{origin}}/chat/{{chatId}}?from=email&type=recommendedJob">{{btn}}</a>
+                <a class="btn" target="_blank" href="{{url}}">{{btn}}</a>
             </div>
             <div class="footer">
                 <div class="footer-title">{{followUs}}</div>
