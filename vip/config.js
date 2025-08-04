@@ -7,10 +7,6 @@ export default () => {
         hello: 'Hi Jordan Smith,',
         content:
             '🎉Great news!  Yu Hien, a Human Resource Manager at Bossjob, has requested your resume for the role of Product Manager.This could be the start of something big — let them know you`re ready!',
-        btn: 'Access Templates Now',
-        followUs: 'Follow us on',
-        sentBy: 'Sent by Bossjob',
-        contactForHelp: 'If you did not sign up for Bossjob, please contact support@bossjob.com for help',
         // 根据地区返回各媒体的url
         FacebookUrl: 'https://www.facebook.com/BossjobSG',
         InstagramUrl: 'https://www.instagram.com/bossjobsg',
