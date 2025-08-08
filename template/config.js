@@ -54,41 +54,9 @@ export default () => {
     };
 
     if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-        // 处理 Handlebars 条件语句 {{#if condition}} ... {{/if}}
-        function processHandlebarsConditions(html) {
-            return html.replace(/{{#if\s+([^}]+)}}([\s\S]*?){{\/if}}/g, (match, condition, content) => {
-                return config[condition.trim()] ? content : '';
-            });
-        }
-
-        // 处理 Handlebars each 循环 {{#each socials}} ... {{/each}}
-        function processHandlebarsEach(html) {
-            return html.replace(/{{#each\s+([^}]+)}}([\s\S]*?){{\/each}}/g, (match, listName, itemTemplate) => {
-                const list = config[listName.trim()];
-                if (!Array.isArray(list)) return '';
-
-                return list
-                    .map((item) => {
-                        // 替换循环内部的this.xxx变量
-                        return itemTemplate.replace(/{{this\.([^}]+)}}/g, (subMatch, key) => {
-                            return item[key.trim()] || subMatch;
-                        });
-                    })
-                    .join('');
-            });
-        }
-
-        // 替换普通占位符
-        function replacePlaceholders(html) {
-            return html.replace(/{{([^}]+)}}/g, (match, key) => config[key.trim()] || match);
-        }
-
         document.addEventListener('DOMContentLoaded', () => {
-            let html = document.body.innerHTML;
-            html = processHandlebarsConditions(html);
-            html = processHandlebarsEach(html);
-            html = replacePlaceholders(html);
-            document.body.innerHTML = html;
+            const template = Handlebars.compile(document.body.innerHTML);
+            document.body.innerHTML = template(config);
         });
     }
 };

@@ -6,8 +6,17 @@ const css = require('css');
 // 配置常量
 const TARGET_DIR = 'template';
 
+/**
+ * 应用配置
+ * @type {Object}
+ */
+const config = {
+    inputFile: path.join(__dirname, TARGET_DIR, 'index.html'),
+    outputFile: path.join(__dirname, TARGET_DIR, 'template.html'),
+};
+
 // 读取原始HTML文件
-const htmlContent = fs.readFileSync(path.join(__dirname, TARGET_DIR, 'index.html'), 'utf8');
+const htmlContent = fs.readFileSync(config.inputFile, 'utf8');
 
 // 加载HTML到cheerio
 const $ = cheerio.load(htmlContent, {
@@ -85,5 +94,5 @@ $('style').remove();
 
 // 输出处理后的HTML
 const resultHtml = $.html();
-fs.writeFileSync(path.join(__dirname, TARGET_DIR, 'index2.html'), resultHtml, 'utf8');
-console.log('转换完成，结果已保存到 index-with-inline-styles.html');
+fs.writeFileSync(config.outputFile, resultHtml, 'utf8');
+console.log(`转换完成，结果已保存到 ${config.outputFile}`);
