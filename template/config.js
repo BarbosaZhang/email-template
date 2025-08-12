@@ -1,12 +1,13 @@
 export default () => {
     const config = {
-        userId: 2862695, // 用于识别用户
-        vipEndTime: 1854021131863, // vip结束时间 1754021131863
-        origin: 'https://aicv.bossjob.com/en-us', // url包含地区与语言
-        // 文案
-        Jobseeker_Name: 'Jordan Smith',
+        // 按钮点击跳转的地址，需带上?from=email&type=supplementaryInformation参数
+        href: 'https://dev.employer.bossjob.com/new-registration?from=email&type=supplementaryInformation',
+        // 用户名称
+        userName: 'Jordan Smith',
+        // 正文
         content:
             '🎉Great news!  Yu Hien, a Human Resource Manager at Bossjob, has requested your resume for the role of Product Manager.This could be the start of something big — let them know you`re ready!',
+        // 页脚社交媒体
         socials: [
             {
                 type: 'facebook',

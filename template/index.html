@@ -47,10 +47,6 @@
                 font-size: 16px;
                 line-height: 28px;
             }
-            .img {
-                width: 100%;
-                margin-top: 24px;
-            }
             .btn {
                 display: block;
                 margin: 24px 5% 0;
@@ -108,17 +104,10 @@
                     alt="bossjob"
                 />
                 <div class="cards">
-                    <div class="title">Hi {{Jobseeker_Name}},</div>
+                    <div class="title">Hi {{userName}},</div>
                     <div class="content">{{content}}</div>
-                    <img
-                        class="img"
-                        src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/d48f6365-dde7-4c54-a73e-1111bed17931/1216x640.png"
-                        alt="bossjob"
-                    />
                 </div>
-                <a class="btn" target="_blank" href="{{origin}}?from=email&type=vip&vipEndTime={{vipEndTime}}&userId={{userId}}">
-                    Access Templates Now
-                </a>
+                <a class="btn" target="_blank" href="{{href}}"> Access Templates Now </a>
             </div>
             <div class="footer">
                 <div class="footer-title">Follow us on</div>

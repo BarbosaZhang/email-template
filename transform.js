@@ -2,46 +2,6 @@ const fs = require('fs').promises;
 const path = require('path');
 const Handlebars = require('handlebars');
 
-// 注册所有常用逻辑辅助函数
-function registerHelpers(Handlebars) {
-    // 等于 (===)
-    Handlebars.registerHelper('eq', function (a, b) {
-        return a === b;
-    });
-
-    // 不等于 (!==)
-    Handlebars.registerHelper('ne', function (a, b) {
-        return a !== b;
-    });
-
-    // 大于 (>)
-    Handlebars.registerHelper('gt', function (a, b) {
-        return Number(a) > Number(b);
-    });
-
-    // 小于 (<)
-    Handlebars.registerHelper('lt', function (a, b) {
-        return Number(a) < Number(b);
-    });
-
-    // 与运算 (&&)
-    Handlebars.registerHelper('and', function (a, b) {
-        return a && b;
-    });
-
-    // 或运算 (||)
-    Handlebars.registerHelper('or', function (a, b) {
-        return a || b;
-    });
-
-    // 非运算 (!)
-    Handlebars.registerHelper('not', function (value) {
-        return !value;
-    });
-}
-// 注册所有常用逻辑辅助函数
-registerHelpers(Handlebars);
-
 // 配置常量
 const TARGET_DIR = 'Employer-SupplementaryInformation';
 
@@ -102,6 +62,46 @@ async function writeOutputFile(content) {
         throw new Error(`写入输出文件失败: ${error.message}`);
     }
 }
+
+// 注册SendGrid风格的块级辅助函数
+function registerSendGridHelpers(Handlebars) {
+    // 等于判断：{{#equals a b}}...{{else}}...{{/equals}}
+    Handlebars.registerHelper('equals', function (a, b, options) {
+        return a === b ? options.fn(this) : options.inverse(this);
+    });
+
+    // 不等于判断：{{#notEquals a b}}...{{else}}...{{/notEquals}}
+    Handlebars.registerHelper('notEquals', function (a, b, options) {
+        return a !== b ? options.fn(this) : options.inverse(this);
+    });
+
+    // 大于判断：{{#greaterThan a b}}...{{else}}...{{/greaterThan}}
+    Handlebars.registerHelper('greaterThan', function (a, b, options) {
+        return Number(a) > Number(b) ? options.fn(this) : options.inverse(this);
+    });
+
+    // 小于判断：{{#lessThan a b}}...{{else}}...{{/lessThan}}
+    Handlebars.registerHelper('lessThan', function (a, b, options) {
+        return Number(a) < Number(b) ? options.fn(this) : options.inverse(this);
+    });
+
+    // 与运算：{{#and a b}}...{{else}}...{{/and}}
+    Handlebars.registerHelper('and', function (a, b, options) {
+        return a && b ? options.fn(this) : options.inverse(this);
+    });
+
+    // 或运算：{{#or a b}}...{{else}}...{{/or}}
+    Handlebars.registerHelper('or', function (a, b, options) {
+        return a || b ? options.fn(this) : options.inverse(this);
+    });
+
+    // 反向判断（与if相反）：{{#Unless condition}}...{{else}}...{{/Unless}}
+    Handlebars.registerHelper('Unless', function (condition, options) {
+        return !condition ? options.fn(this) : options.inverse(this);
+    });
+}
+// 注册所有常用逻辑辅助函数
+registerSendGridHelpers(Handlebars);
 
 /**
  * 主处理函数

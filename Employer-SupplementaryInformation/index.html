@@ -95,6 +95,7 @@
                 padding: 20px;
                 overflow: hidden;
                 margin-top: 16px;
+                box-shadow: 0px 4px 6px 0px #a2b7cb1a;
             }
             .left {
                 margin-right: 120px;
@@ -149,7 +150,7 @@
                 <div class="cards">
                     <div class="title">Hi {{userName}},</div>
                     <div class="content">{{content}}</div>
-                    {{#if (eq missingInformation 'Personal')}}
+                    {{#equals missingInformation 'Personal'}}
                     <div class="card">
                         <div class="right">
                             <img
@@ -163,7 +164,7 @@
                             <a target="_blank" href="{{href}}" class="card-btn">Update now</a>
                         </div>
                     </div>
-                    {{/if}} {{#if (eq missingInformation 'Company')}}
+                    {{/equals}} {{#equals missingInformation 'Company'}}
                     <div class="card">
                         <div class="right">
                             <img
@@ -179,7 +180,7 @@
                             <a target="_blank" href="{{href}}" class="card-btn">Update now</a>
                         </div>
                     </div>
-                    {{/if}} {{#if (eq missingInformation 'Verify')}}
+                    {{/equals}} {{#equals missingInformation 'Verify'}}
                     <div class="card">
                         <div class="right">
                             <img
@@ -193,7 +194,7 @@
                             <a target="_blank" href="{{href}}" class="card-btn">Update now</a>
                         </div>
                     </div>
-                    {{/if}} {{#if (eq missingInformation 'Publish')}}
+                    {{/equals}} {{#equals missingInformation 'Publish'}}
                     <div class="card">
                         <div class="right">
                             <img
@@ -207,17 +208,17 @@
                             <a target="_blank" href="{{href}}" class="card-btn">Update now</a>
                         </div>
                     </div>
-                    {{/if}}
+                    {{/equals}}
                 </div>
-                {{#if (eq missingInformation 'Personal')}}
+                {{#equals missingInformation 'Personal'}}
                 <a class="btn" target="_blank" href="{{href}}">Complete My Profile Now</a>
-                {{/if}} {{#if (eq missingInformation 'Company')}}
+                {{/equals}} {{#equals missingInformation 'Company'}}
                 <a class="btn" target="_blank" href="{{href}}">Improve company information</a>
-                {{/if}} {{#if (eq missingInformation 'Verify')}}
+                {{/equals}} {{#equals missingInformation 'Verify'}}
                 <a class="btn" target="_blank" href="{{href}}">Get certified immediately</a>
-                {{/if}} {{#if (eq missingInformation 'Publish')}}
+                {{/equals}} {{#equals missingInformation 'Publish'}}
                 <a class="btn" target="_blank" href="{{href}}">Publish jobs immediately</a>
-                {{/if}}
+                {{/equals}}
             </div>
             <div class="footer">
                 <div class="footer-title">Follow us on</div>
