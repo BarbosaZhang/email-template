@@ -54,7 +54,45 @@ export default () => {
     };
 
     if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+        // 注册所有常用逻辑辅助函数
+        function registerHelpers(Handlebars) {
+            // 等于 (===)
+            Handlebars.registerHelper('eq', function (a, b) {
+                return a === b;
+            });
+
+            // 不等于 (!==)
+            Handlebars.registerHelper('ne', function (a, b) {
+                return a !== b;
+            });
+
+            // 大于 (>)
+            Handlebars.registerHelper('gt', function (a, b) {
+                return Number(a) > Number(b);
+            });
+
+            // 小于 (<)
+            Handlebars.registerHelper('lt', function (a, b) {
+                return Number(a) < Number(b);
+            });
+
+            // 与运算 (&&)
+            Handlebars.registerHelper('and', function (a, b) {
+                return a && b;
+            });
+
+            // 或运算 (||)
+            Handlebars.registerHelper('or', function (a, b) {
+                return a || b;
+            });
+
+            // 非运算 (!)
+            Handlebars.registerHelper('not', function (value) {
+                return !value;
+            });
+        }
         document.addEventListener('DOMContentLoaded', () => {
+            registerHelpers(Handlebars);
             const template = Handlebars.compile(document.body.innerHTML);
             document.body.innerHTML = template(config);
         });

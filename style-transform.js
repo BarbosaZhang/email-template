@@ -4,7 +4,7 @@ const cheerio = require('cheerio');
 const css = require('css');
 
 // 配置常量
-const TARGET_DIR = 'template';
+const TARGET_DIR = 'Employer-SupplementaryInformation';
 
 /**
  * 应用配置

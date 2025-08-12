@@ -2,8 +2,48 @@ const fs = require('fs').promises;
 const path = require('path');
 const Handlebars = require('handlebars');
 
+// 注册所有常用逻辑辅助函数
+function registerHelpers(Handlebars) {
+    // 等于 (===)
+    Handlebars.registerHelper('eq', function (a, b) {
+        return a === b;
+    });
+
+    // 不等于 (!==)
+    Handlebars.registerHelper('ne', function (a, b) {
+        return a !== b;
+    });
+
+    // 大于 (>)
+    Handlebars.registerHelper('gt', function (a, b) {
+        return Number(a) > Number(b);
+    });
+
+    // 小于 (<)
+    Handlebars.registerHelper('lt', function (a, b) {
+        return Number(a) < Number(b);
+    });
+
+    // 与运算 (&&)
+    Handlebars.registerHelper('and', function (a, b) {
+        return a && b;
+    });
+
+    // 或运算 (||)
+    Handlebars.registerHelper('or', function (a, b) {
+        return a || b;
+    });
+
+    // 非运算 (!)
+    Handlebars.registerHelper('not', function (value) {
+        return !value;
+    });
+}
+// 注册所有常用逻辑辅助函数
+registerHelpers(Handlebars);
+
 // 配置常量
-const TARGET_DIR = 'template';
+const TARGET_DIR = 'Employer-SupplementaryInformation';
 
 /**
  * 应用配置
