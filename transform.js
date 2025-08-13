@@ -3,7 +3,7 @@ const path = require('path');
 const Handlebars = require('handlebars');
 
 // 配置常量
-const TARGET_DIR = 'Employer-SupplementaryInformation';
+const TARGET_DIR = 'supplementInformation';
 
 /**
  * 应用配置

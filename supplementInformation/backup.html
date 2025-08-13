@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Remind users to supplement information - Experimental Group</title>
+        <style type="text/css">
+            * {
+                padding: 0;
+                margin: 0;
+            }
+            a {
+                text-decoration: none;
+            }
+            a:hover {
+                filter: brightness(1.2);
+            }
+            body {
+                background-color: #f5f5f5;
+                font-family: Arial, sans-serif;
+            }
+            img {
+                display: block;
+            }
+            @media (max-width: 540px) {
+                .card-title {
+                    font-size: 20px;
+                    line-height: 30px;
+                }
+
+                .card-des {
+                    font-size: 16px;
+                    line-height: 24px;
+                }
+                .card-btn {
+                    padding: 0 16px;
+                    height: 36px;
+                    line-height: 36px;
+                }
+            }
+            @media (max-width: 380px) {
+                .card-title {
+                    font-size: 18px;
+                    line-height: 24px;
+                }
+                .card-des {
+                    font-size: 14px;
+                    line-height: 20px;
+                }
+            }
+        </style>
+    </head>
+    <body style="background-color: #f5f5f5; font-family: Arial, sans-serif; padding: 0; margin: 0">
+        <div class="main" style="max-width: 740px; margin: 0 auto">
+            <div class="bg" style="background: #92add6 linear-gradient(0deg, #eff4fb 0%, #0066ff 100%); padding-bottom: 5%">
+                <img
+                    class="bg1"
+                    src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/ee351353-2cdd-41cd-82a7-587cbb0c0498/1480x320.png"
+                    alt="bossjob"
+                    style="width: 100%; display: block"
+                />
+                <div class="cards" style="margin: 0 5% 3%; padding: 3.6%; background: #fff; border-radius: 20px">
+                    <div class="title" style="font-weight: 600; font-size: 18px; line-height: 28px; padding-bottom: 12px">
+                        Hi {{Jobseeker_Name}},
+                    </div>
+                    <div class="hello" style="font-weight: 400; font-size: 16px; line-height: 28px; padding-bottom: 12px">{{content}}</div>
+                    <img
+                        class="icons"
+                        src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/d415e3ae-c673-42c6-b45d-8f4f5fe97aed/198x92.png"
+                        alt="bossjob"
+                        style="height: 40px; display: block"
+                    />
+                    <div class="des" style="font-weight: 400; font-size: 16px; line-height: 28px; padding-top: 24px">
+                        👇Here’s what you’re missing — and what you could be getting:
+                    </div>
+                    {{#if is_basic_info}}
+                    <div
+                        class="card"
+                        style="
+                            margin-top: 12px;
+                            padding: 20px;
+                            border: 1px solid #ebeef0;
+                            box-shadow: 0px 4px 6px 0px #a2b7cb1a;
+                            border-radius: 12px;
+                            vertical-align: top;
+                        "
+                    >
+                        <div class="left" style="display: inline-block; width: 78%">
+                            <div class="card-title" style="font-weight: 700; font-size: 24px; line-height: 38px">Personal Information</div>
+                            <div
+                                class="card-des"
+                                style="font-weight: 500; font-size: 20px; line-height: 28px; padding: 3px 0 12px; color: #646566"
+                            >
+                                Fill in personal information, so good jobs can find you
+                            </div>
+                            <a
+                                class="card-btn"
+                                target="_blank"
+                                href="{{basic_info_url}}"
+                                style="
+                                    display: inline-block;
+                                    padding: 0 32px;
+                                    font-weight: 700;
+                                    font-size: 16px;
+                                    height: 48px;
+                                    line-height: 48px;
+                                    cursor: pointer;
+                                    color: #1c70ee;
+                                    border: 1.2px solid #1c70ee;
+                                    border-radius: 12px;
+                                    text-decoration: none;
+                                "
+                                >Update Now</a
+                            >
+                        </div>
+                        <div style="width: 20%; float: right">
+                            <img
+                                class="card-img"
+                                src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/8cc31c4f-0436-4f4b-9407-cd907ddacb31/192x193.png"
+                                alt="Personal Information"
+                                style="width: 100%; display: block"
+                            />
+                        </div>
+                    </div>
+                    {{/if}} {{#if is_job_preferences}}
+                    <div
+                        class="card"
+                        style="
+                            margin-top: 12px;
+                            padding: 20px;
+                            border: 1px solid #ebeef0;
+                            box-shadow: 0px 4px 6px 0px #a2b7cb1a;
+                            border-radius: 12px;
+                            vertical-align: top;
+                        "
+                    >
+                        <div class="left" style="display: inline-block; width: 78%">
+                            <div class="card-title" style="font-weight: 700; font-size: 24px; line-height: 38px">Job Preferences</div>
+                            <div
+                                class="card-des"
+                                style="font-weight: 500; font-size: 20px; line-height: 28px; padding: 3px 0 12px; color: #646566"
+                            >
+                                Clarify job preferences to improve matching efficiency
+                            </div>
+                            <a
+                                class="card-btn"
+                                target="_blank"
+                                href="{{job_preferences_url}}"
+                                style="
+                                    display: inline-block;
+                                    padding: 0 32px;
+                                    font-weight: 700;
+                                    font-size: 16px;
+                                    height: 48px;
+                                    line-height: 48px;
+                                    cursor: pointer;
+                                    color: #1c70ee;
+                                    border: 1.2px solid #1c70ee;
+                                    border-radius: 12px;
+                                    text-decoration: none;
+                                "
+                                >Update Now</a
+                            >
+                        </div>
+                        <div style="width: 20%; float: right">
+                            <img
+                                class="card-img"
+                                src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/c1a3d6ec-60dd-4370-ade3-5a42b50d34aa/192x193.png"
+                                alt="Job Preferences"
+                                style="width: 100%; display: block"
+                            />
+                        </div>
+                    </div>
+                    {{/if}} {{#if is_work_experiences}}
+                    <div
+                        class="card"
+                        style="
+                            margin-top: 12px;
+                            padding: 20px;
+                            border: 1px solid #ebeef0;
+                            box-shadow: 0px 4px 6px 0px #a2b7cb1a;
+                            border-radius: 12px;
+                            vertical-align: top;
+                        "
+                    >
+                        <div class="left" style="display: inline-block; width: 78%">
+                            <div class="card-title" style="font-weight: 700; font-size: 24px; line-height: 38px">Work Experience</div>
+                            <div
+                                class="card-des"
+                                style="font-weight: 500; font-size: 20px; line-height: 28px; padding: 3px 0 12px; color: #646566"
+                            >
+                                Supplementing your work can increase your exposure by
+                                <span class="card-des-blue" style="color: #1c70ee">+20%</span>
+                            </div>
+                            <a
+                                class="card-btn"
+                                target="_blank"
+                                href="{{work_experience_url}}"
+                                style="
+                                    display: inline-block;
+                                    padding: 0 32px;
+                                    font-weight: 700;
+                                    font-size: 16px;
+                                    height: 48px;
+                                    line-height: 48px;
+                                    cursor: pointer;
+                                    color: #1c70ee;
+                                    border: 1.2px solid #1c70ee;
+                                    border-radius: 12px;
+                                    text-decoration: none;
+                                "
+                                >Update Now</a
+                            >
+                        </div>
+                        <div style="width: 20%; float: right">
+                            <img
+                                class="card-img"
+                                src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/d18a72c7-789d-4915-8456-d9337ba85d78/192x193.png"
+                                alt="Work Experience"
+                                style="width: 100%; display: block"
+                            />
+                        </div>
+                    </div>
+                    {{/if}} {{#if is_educations}}
+                    <div
+                        class="card"
+                        style="
+                            margin-top: 12px;
+                            padding: 20px;
+                            border: 1px solid #ebeef0;
+                            box-shadow: 0px 4px 6px 0px #a2b7cb1a;
+                            border-radius: 12px;
+                            vertical-align: top;
+                        "
+                    >
+                        <div class="left" style="display: inline-block; width: 78%">
+                            <div class="card-title" style="font-weight: 700; font-size: 24px; line-height: 38px">Education Experience</div>
+                            <div
+                                class="card-des"
+                                style="font-weight: 500; font-size: 20px; line-height: 28px; padding: 3px 0 12px; color: #646566"
+                            >
+                                Education info increases your chance of better job matches
+                            </div>
+                            <a
+                                class="card-btn"
+                                target="_blank"
+                                href="{{education_url}}"
+                                style="
+                                    display: inline-block;
+                                    padding: 0 32px;
+                                    font-weight: 700;
+                                    font-size: 16px;
+                                    height: 48px;
+                                    line-height: 48px;
+                                    cursor: pointer;
+                                    color: #1c70ee;
+                                    border: 1.2px solid #1c70ee;
+                                    border-radius: 12px;
+                                    text-decoration: none;
+                                "
+                                >Update Now</a
+                            >
+                        </div>
+                        <div style="width: 20%; float: right">
+                            <img
+                                class="card-img"
+                                src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/1fb2d5f7-1a2e-492a-b0ff-5fcfeeddbe10/192x193.png"
+                                alt="Education Experience"
+                                style="width: 100%; display: block"
+                            />
+                        </div>
+                    </div>
+                    {{/if}} {{#if is_resume}}
+                    <div
+                        class="card"
+                        style="
+                            margin-top: 12px;
+                            padding: 20px;
+                            border: 1px solid #ebeef0;
+                            box-shadow: 0px 4px 6px 0px #a2b7cb1a;
+                            border-radius: 12px;
+                            vertical-align: top;
+                        "
+                    >
+                        <div class="left" style="display: inline-block; width: 78%">
+                            <div class="card-title" style="font-weight: 700; font-size: 24px; line-height: 38px">
+                                Upload Your Attached Resume
+                            </div>
+                            <div
+                                class="card-des"
+                                style="font-weight: 500; font-size: 20px; line-height: 28px; padding: 3px 0 12px; color: #646566"
+                            >
+                                Optimize your resume to get more relevant job recommendations
+                            </div>
+                            <a
+                                class="card-btn"
+                                target="_blank"
+                                href="{{resume_url}}"
+                                style="
+                                    display: inline-block;
+                                    padding: 0 32px;
+                                    font-weight: 700;
+                                    font-size: 16px;
+                                    height: 48px;
+                                    line-height: 48px;
+                                    cursor: pointer;
+                                    color: #1c70ee;
+                                    border: 1.2px solid #1c70ee;
+                                    border-radius: 12px;
+                                    text-decoration: none;
+                                "
+                                >Update Now</a
+                            >
+                        </div>
+                        <div style="width: 20%; float: right">
+                            <img
+                                class="card-img"
+                                src="http://cdn.mcauto-images-production.sendgrid.net/70804e4395979239/54a04769-c02f-4016-8685-081ab9b7c842/192x193.png"
+                                alt="Upload Your Attached Resume"
+                                style="width: 100%; display: block"
+                            />
+                        </div>
+                    </div>
+                    {{/if}}
+                </div>
+                <a
+                    class="btn"
+                    target="_blank"
+                    href="{{update_profile_url}}"
+                    style="
+                        display: block;
+                        margin: 24px 5% 0;
+                        height: 48px;
+                        line-height: 48px;
+                        text-align: center;
+                        font-weight: 700;
+                        font-size: 16px;
+                        color: #ffffff;
+                        cursor: pointer;
+                        background-color: #1c70ee;
+                        border-radius: 12px;
+                        text-decoration: none;
+                    "
+                >
+                    Complete My Profile Now
+                </a>
+            </div>
+            <div class="footer" style="padding: 24px 20px 30px; text-align: center; background-color: #ffffff">
+                <div class="footer-title" style="font-weight: 700; font-size: 16px; line-height: 24px">Follow us on</div>
+                <div class="footer-imgs" style="margin: 12px 0">
+                    {{#each socials}}
+                    <a target="_blank" href="{{this.link}}" style="display: inline-block; margin: 0 2px; text-decoration: none">
+                        <img src="{{this.img_url}}" alt="{{this.name}}" style="width: 24px; height: 24px; display: block" />
+                    </a>
+                    {{/each}}
+                </div>
+                <div class="footer-text" style="font-weight: 400; font-size: 16px; line-height: 28px; text-align: center; color: #646566">
+                    Sent by Bossjob<br />
+                    If you did not sign up for Bossjob, please contact support@bossjob.com for help
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

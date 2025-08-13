@@ -4,14 +4,55 @@
     "is_work_experiences": true,
     "is_educations": true,
     "is_resume": true,
-    "step": 2,
-    "origin": "https://bossjob.com/en-us",
     "content": "🎉 Good news — your profile has already sparked interest from top employers on Bossjob. But before they reach out, you’ll need to finish your profile.",
-    "FacebookUrl": "https://www.facebook.com/BossjobSG",
-    "InstagramUrl": "https://www.instagram.com/bossjobsg",
-    "LinkedinUrl": "https://www.linkedin.com/company/bossjobofficial",
-    "YoutubeUrl": "https://www.youtube.com/@BossjobOfficial",
-    "XUrl": "https://x.com/BossjobOfficial",
-    "TikTokUrl": "https://www.tiktok.com/@bossjobsg",
-    "TelegramUrl": "https://t.me/bossjob_sg"
+    "update_profile_url": "https://cyyj.adj.st/bossjob.ph?adj_t=1if3a91o&adj_deep_link=bossjob%3A%2F%2Fbossjob.ph%2Fonline-resume&adj_redirect=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_android=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_ios=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile",
+    "basic_info_url": "https://cyyj.adj.st/bossjob.ph?adj_t=1if3a91o&adj_deep_link=bossjob%3A%2F%2Fbossjob.ph%2Fonline-resume&adj_redirect=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_android=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_ios=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile",
+    "job_preferences_url": "https://cyyj.adj.st/bossjob.ph?adj_t=1if3a91o&adj_deep_link=bossjob%3A%2F%2Fbossjob.ph%2Fonline-resume&adj_redirect=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_android=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_ios=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile",
+    "work_experience_url": "https://cyyj.adj.st/bossjob.ph?adj_t=1if3a91o&adj_deep_link=bossjob%3A%2F%2Fbossjob.ph%2Fonline-resume&adj_redirect=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_android=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_ios=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile",
+    "education_url": "https://cyyj.adj.st/bossjob.ph?adj_t=1if3a91o&adj_deep_link=bossjob%3A%2F%2Fbossjob.ph%2Fonline-resume&adj_redirect=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_android=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_ios=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile",
+    "resume_url": "https://cyyj.adj.st/bossjob.ph?adj_t=1if3a91o&adj_deep_link=bossjob%3A%2F%2Fbossjob.ph%2Fonline-resume&adj_redirect=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_android=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile&adj_redirect_ios=http%3A%2F%2Flocalhost%3A3004%2Fmanage-profile",
+    "socials": [
+        {
+            "type": "facebook",
+            "name": "Facebook",
+            "link": "https://go.bossjob.com/jp/facebook",
+            "img_url": "https://assets.bossjob.com/email/social-icon/facebook.png"
+        },
+        {
+            "type": "instagram",
+            "name": "Instagram",
+            "link": "https://go.bossjob.com/jp/instagram",
+            "img_url": "https://assets.bossjob.com/email/social-icon/instagram.png"
+        },
+        {
+            "type": "linkedin",
+            "name": "Linkedin",
+            "link": "https://go.bossjob.com/jp/linkedin",
+            "img_url": "https://assets.bossjob.com/email/social-icon/linkedin.png"
+        },
+        {
+            "type": "youtube",
+            "name": "Youtube",
+            "link": "https://go.bossjob.com/jp/youtube",
+            "img_url": "https://assets.bossjob.com/email/social-icon/youtube.png"
+        },
+        {
+            "type": "x",
+            "name": "X",
+            "link": "https://go.bossjob.com/jp/x",
+            "img_url": "https://assets.bossjob.com/email/social-icon/x.png"
+        },
+        {
+            "type": "tiktok",
+            "name": "Tiktok",
+            "link": "https://go.bossjob.com/jp/tiktok",
+            "img_url": "https://assets.bossjob.com/email/social-icon/tiktok.png"
+        },
+        {
+            "type": "telegram",
+            "name": "Telegram",
+            "link": "https://go.bossjob.com/jp/telegram",
+            "img_url": "https://assets.bossjob.com/email/social-icon/telegram.png"
+        }
+    ]
 }
